@@ -1,0 +1,8 @@
+{
+  "blocks": 3,
+  "block_size": 60,
+  "road_width": 14,
+  "seed": 1985,
+  "player_spawn": [74, 90],
+  "car_spawn": [80, 80]
+}
